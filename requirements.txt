@@ -1,0 +1,9 @@
+# Core interfaces and table processing
+pandas>=2.0
+PyYAML>=6.0
+
+# Optional runtime dependency for src/geometry/catalytic_distance.py
+MDAnalysis>=2.6
+
+# Development / test
+pytest>=7.0

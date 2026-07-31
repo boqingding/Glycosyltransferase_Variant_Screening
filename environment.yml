@@ -1,0 +1,9 @@
+name: glycosyltransferase-screening
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas>=2.0
+  - pyyaml>=6.0
+  - mdanalysis>=2.6
+  - pytest>=7.0

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+
+# Local configuration and external tool logs
+config.local.yaml
+*.log
+runs/
+outputs/
+
+# Large or sensitive scientific assets (use explicit, reviewed demo fixtures only)
+*.xtc
+*.trr
+*.tpr
+*.edr
+*.cpt
+*.dcd
+*.pdbqt
+*.pdb
+*.fasta
+*.fa
+
+# Explicitly retain artificial demo fixtures
+!data/demo/example_receptor.pdb
+!data/demo/example_geometry_complex.pdb
+!data/demo/example_ligand.pdbqt
+!data/demo/example_receptor.pdbqt
+!data/demo/example_vina_output.pdbqt

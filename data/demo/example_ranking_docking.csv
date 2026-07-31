@@ -1,0 +1,5 @@
+candidate_id,affinity,docking_status
+candidate_001,-7.5,success
+candidate_002,-6.0,success
+candidate_003,,docking_failed
+candidate_004,-8.0,success

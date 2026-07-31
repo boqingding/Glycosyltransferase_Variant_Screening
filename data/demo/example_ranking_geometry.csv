@@ -1,0 +1,5 @@
+candidate_id,geometry_score,distance,geometry_status
+candidate_001,,3.5,evaluated
+candidate_002,,6.5,evaluated
+candidate_003,,3.8,evaluated
+candidate_004,,4.0,geometry_failed

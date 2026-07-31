@@ -1,0 +1,15 @@
+# Synthetic-demo defaults. Replace with case-specific, reviewed settings.
+weights:
+  affinity: 0.6
+  geometry: 0.4
+docking:
+  affinity_column: affinity
+  status_column: docking_status
+  success_statuses: [success, parsed, completed]
+geometry:
+  status_column: geometry_status
+  mode: target_window
+  distance_column: distance
+  target_window: [3.0, 4.0]
+  tolerance: 2.0
+  success_statuses: [success, evaluated]

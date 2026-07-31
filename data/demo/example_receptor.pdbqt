@@ -1,0 +1,4 @@
+REMARK Synthetic non-biological receptor fixture for command-generation tests only.
+ATOM      1  CA  ALA A   1       0.000   0.000   0.000  0.00  0.00    0.000 C
+ATOM      2  CA  GLY A   2       4.000   0.000   0.000  0.00  0.00    0.000 C
+END

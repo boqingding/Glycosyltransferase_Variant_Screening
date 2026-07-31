@@ -1,0 +1,4 @@
+candidate_id,variant_label,source,status
+candidate_001,demo_variant_A,synthetic,ready
+candidate_002,demo_variant_B,synthetic,ready
+candidate_003,demo_variant_C,synthetic,ready

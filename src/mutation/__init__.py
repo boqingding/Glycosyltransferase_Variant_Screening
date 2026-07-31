@@ -1,0 +1,1 @@
+"""Candidate-library metadata interfaces."""

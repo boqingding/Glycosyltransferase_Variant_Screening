@@ -1,0 +1,5 @@
+REMARK Synthetic non-biological fixture for interface tests only.
+ROOT
+ATOM      1  C1  LIG A   1       3.000   4.000   0.000  0.00  0.00    0.000 C
+ENDROOT
+TORSDOF 0

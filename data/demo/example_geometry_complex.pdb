@@ -1,0 +1,5 @@
+REMARK Synthetic non-biological complex fixture for geometry tests only.
+ATOM      1  CA  HIS A  21       0.000   0.000   0.000  1.00  0.00           C
+ATOM      2  CA  HIS A  22       0.000   0.000   0.000  1.00  0.00           C
+HETATM    3  C1  LIG B   1       3.000   4.000   0.000  1.00  0.00           C
+END
